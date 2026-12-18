@@ -22,20 +22,9 @@
 
 ## 知识地图
 
-```mermaid
-flowchart LR
-    A["01 环境与张量基础<br/>Tensor · dtype · shape · device · autograd"] --> B["02 Dataset 与 DataLoader<br/>__len__ · __getitem__ · batch · shuffle"]
-    B --> C["03 transforms 与 TensorBoard<br/>ToTensor · Normalize · 数据增强 · 可视化"]
-    C --> D["04 nn.Module 与网络层<br/>Linear · Conv2d · MaxPool2d · ReLU · Sequential"]
-    D --> E["05 损失、优化器与训练循环<br/>CrossEntropyLoss · SGD/Adam · zero_grad · StepLR"]
-    E --> F["06 模型保存与预训练模型<br/>state_dict · checkpoint · VGG16 · 迁移学习"]
-    F --> G["07 图像分类实战<br/>CIFAR-10 CNN · MNIST CNN · Flowers-102 ResNet 微调"]
-    A --> H["08 鱼书：NumPy 深度学习基础<br/>感知机 · 反向传播 · 优化器 · im2col · CNN"]
-    E --> H
-    G --> I["09 面试速查与自测"]
-    H --> I
-    I --> J["10 API 速查"]
-```
+![PyTorch 与深度学习 · 知识架构图](docs/knowledge-architecture.png)
+
+> 高清原图：[PNG](docs/knowledge-architecture.png) · [可编辑 SVG](docs/knowledge-architecture.svg)（2560×1500，可直接导入 Figma / draw.io 二次编辑）
 
 一句话主线：
 
