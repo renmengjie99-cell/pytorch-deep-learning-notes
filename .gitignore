@@ -1,0 +1,36 @@
+# 数据集与模型权重
+data/
+dataset/
+datasets/
+flower_data/
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.onnx
+
+# TensorBoard / 训练日志
+logs/
+logs_*/
+runs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter 输出
+*.html
